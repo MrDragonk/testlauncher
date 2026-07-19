@@ -1,0 +1,880 @@
+{
+  "files": [
+    {
+      "name": "mods",
+      "path": "",
+      "url": "https://mrdragonk.github.io/testlauncher/mods",
+      "type": "FOLDER"
+    },
+    {
+      "name": "config",
+      "path": "",
+      "url": "https://mrdragonk.github.io/testlauncher/config",
+      "type": "FOLDER"
+    },
+    {
+      "name": "skinrestorer",
+      "path": "",
+      "url": "https://mrdragonk.github.io/testlauncher/skinrestorer",
+      "type": "FOLDER"
+    },
+    {
+      "name": "roughlyenoughitems",
+      "path": "",
+      "url": "https://mrdragonk.github.io/testlauncher/roughlyenoughitems",
+      "type": "FOLDER"
+    },
+    {
+      "name": "relics",
+      "path": "",
+      "url": "https://mrdragonk.github.io/testlauncher/relics",
+      "type": "FOLDER"
+    },
+    {
+      "name": "jei",
+      "path": "",
+      "url": "https://mrdragonk.github.io/testlauncher/jei",
+      "type": "FOLDER"
+    },
+    {
+      "name": "e4mc",
+      "path": "",
+      "url": "https://mrdragonk.github.io/testlauncher/e4mc",
+      "type": "FOLDER"
+    },
+    {
+      "name": "CoroUtil",
+      "path": "",
+      "url": "https://mrdragonk.github.io/testlauncher/CoroUtil",
+      "type": "FOLDER"
+    },
+    {
+      "name": "biomeswevegone",
+      "path": "",
+      "url": "https://mrdragonk.github.io/testlauncher/biomeswevegone",
+      "type": "FOLDER"
+    },
+    {
+      "name": "artifacts",
+      "path": "",
+      "url": "https://mrdragonk.github.io/testlauncher/artifacts",
+      "type": "FOLDER"
+    },
+    {
+      "name": "architectury-13.0.6-neoforge.jar",
+      "path": "mods/",
+      "size": 583913,
+      "sha1": "e8716c02a9221cf567d46cdb7d43885bb7e80860",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/architectury-13.0.6-neoforge.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "artifacts-neoforge-12.0.5.jar",
+      "path": "mods/",
+      "size": 856174,
+      "sha1": "8edf830cf4a18afd75dc063b2b6ff7c42ca89e08",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/artifacts-neoforge-12.0.5.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "cloth-config-15.0.140-neoforge.jar",
+      "path": "mods/",
+      "size": 1163890,
+      "sha1": "c3e5733ba4503b102589a026000fd5ce0212f6f2",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/cloth-config-15.0.140-neoforge.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "Corgilib-NeoForge-1.21.1-5.0.0.2.jar",
+      "path": "mods/",
+      "size": 351522,
+      "sha1": "ce80cad3d6b2dc21c802c5a24025bc1f04eae278",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/Corgilib-NeoForge-1.21.1-5.0.0.2.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "coroutil-neoforge-1.21.0-1.3.8.jar",
+      "path": "mods/",
+      "size": 63981,
+      "sha1": "b044c51d00d60b5645a0c0890812935cd933555f",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/coroutil-neoforge-1.21.0-1.3.8.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "curios-neoforge-9.0.12+1.21.jar",
+      "path": "mods/",
+      "size": 370341,
+      "sha1": "c1b9cbfc16a7e4b04496225bd6a85459c2099165",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/curios-neoforge-9.0.12+1.21.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "DungeonsArise-1.21.x-2.1.60-release.jar",
+      "path": "mods/",
+      "size": 8741830,
+      "sha1": "73fe46960310810b2792b508bf67f29e6c47095d",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/DungeonsArise-1.21.x-2.1.60-release.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "e4mc_minecraft-neoforge-5.2.1.jar.disabled",
+      "path": "mods/",
+      "size": 617249,
+      "sha1": "9a3ddd346bf8569d66cfc08b95a6cbab453c5f10",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/e4mc_minecraft-neoforge-5.2.1.jar.disabled",
+      "type": "MOD"
+    },
+    {
+      "name": "geckolib-neoforge-1.21.1-4.6.6.jar",
+      "path": "mods/",
+      "size": 570291,
+      "sha1": "c69c30c59db895e9af6a5a458b32c41060eb4b3a",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/geckolib-neoforge-1.21.1-4.6.6.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "Geophilic v3.1.3 f15-48.jar",
+      "path": "mods/",
+      "size": 1615342,
+      "sha1": "cb8deb1c1f618d31c46ae12bbb921e5d61a170ba",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/Geophilic v3.1.3 f15-48.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "iris-neoforge-1.8.0-beta.5+mc1.21.1.jar",
+      "path": "mods/",
+      "size": 2312005,
+      "sha1": "c72a0416783c91408bf6c5be7abe63af9ab79fff",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/iris-neoforge-1.8.0-beta.5+mc1.21.1.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "mcwifipnp-1.7.3-1.21-neoforge.jar",
+      "path": "mods/",
+      "size": 79703,
+      "sha1": "7713896b17adbae33cfab1ab4ab0062fbab4d9c6",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/mcwifipnp-1.7.3-1.21-neoforge.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "OctoLib-NEOFORGE-0.4.2.jar",
+      "path": "mods/",
+      "size": 400265,
+      "sha1": "e85ff956af410a7d761bec1ee1a56a39c0861869",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/OctoLib-NEOFORGE-0.4.2.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.0.3.jar",
+      "path": "mods/",
+      "size": 125826,
+      "sha1": "7e419f6c05662b76ec88da60583960ed3f3095ff",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.0.3.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "rarcompat-1.21-0.3.jar",
+      "path": "mods/",
+      "size": 151579,
+      "sha1": "92e46cb4de247d18ec6ff3e0958a72f8c22b6bf2",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/rarcompat-1.21-0.3.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "relics-1.21-0.9.0.2.jar",
+      "path": "mods/",
+      "size": 2144114,
+      "sha1": "ba7416027d3869ec4e521097dcfeb309e4f38bf2",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/relics-1.21-0.9.0.2.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "RoughlyEnoughItems-16.0.783-neoforge.jar",
+      "path": "mods/",
+      "size": 2384313,
+      "sha1": "d432f949cbe21bf9bb239969e3ce070b47aa0a72",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/RoughlyEnoughItems-16.0.783-neoforge.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "rpgtitles-1.4.0.jar",
+      "path": "mods/",
+      "size": 172199,
+      "sha1": "5a15f0c7b4d7e85542fedd8d29675843d9885a8b",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/rpgtitles-1.4.0.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "skinrestorer-2.1.0+1.21-neoforge.jar",
+      "path": "mods/",
+      "size": 93027,
+      "sha1": "1d550fb3eda75904fe3bee3bf38b1cd34b21edf4",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/skinrestorer-2.1.0+1.21-neoforge.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "sodium-neoforge-0.6.0-beta.2+mc1.21.1.jar",
+      "path": "mods/",
+      "size": 1128656,
+      "sha1": "d59103545378e3650ec33b1489bb8d9f4e380fb1",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/sodium-neoforge-0.6.0-beta.2+mc1.21.1.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "TerraBlender-neoforge-1.21.1-4.1.0.3.jar",
+      "path": "mods/",
+      "size": 116942,
+      "sha1": "24f32105cbf328147ac085a0c2c7d99c7b4d29bd",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/TerraBlender-neoforge-1.21.1-4.1.0.3.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "variantsandventures-neoforge-mc1.21.1-1.0.6.jar",
+      "path": "mods/",
+      "size": 1342995,
+      "sha1": "cb86fe10d37add774545fd2680fc38a8655e7ad4",
+      "url": "https://mrdragonk.github.io/testlauncher/mods/variantsandventures-neoforge-mc1.21.1-1.0.6.jar",
+      "type": "MOD"
+    },
+    {
+      "name": "cpm.json",
+      "path": "config/",
+      "size": 441,
+      "sha1": "0b8504e8c96263b013f076b086d0b73ffd4ed0e2",
+      "url": "https://mrdragonk.github.io/testlauncher/config/cpm.json",
+      "type": "OTHER"
+    },
+    {
+      "name": "curios-client.toml",
+      "path": "config/",
+      "size": 702,
+      "sha1": "e50a5d666e3804a2bb109d163d529a33bedddc09",
+      "url": "https://mrdragonk.github.io/testlauncher/config/curios-client.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "curios-common.toml",
+      "path": "config/",
+      "size": 159,
+      "sha1": "2805359d4ad1ce08ef52cc73f84a96dafdc41024",
+      "url": "https://mrdragonk.github.io/testlauncher/config/curios-common.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "curios-server.toml",
+      "path": "config/",
+      "size": 450,
+      "sha1": "dd5d60d72504d0841954a4e082f6829ab93869a8",
+      "url": "https://mrdragonk.github.io/testlauncher/config/curios-server.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "fml.toml",
+      "path": "config/",
+      "size": 1008,
+      "sha1": "38a5bdd34826171364c264c4ba1fce50853c65b8",
+      "url": "https://mrdragonk.github.io/testlauncher/config/fml.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "iris.properties",
+      "path": "config/",
+      "size": 288,
+      "sha1": "8a12cac84bf10f30a78b0cd8b0d63b56733f06eb",
+      "url": "https://mrdragonk.github.io/testlauncher/config/iris.properties",
+      "type": "OTHER"
+    },
+    {
+      "name": "jei-server.toml",
+      "path": "config/",
+      "size": 321,
+      "sha1": "72bc9e533d0ff9b7a9792ff0b350f0b13ee06716",
+      "url": "https://mrdragonk.github.io/testlauncher/config/jei-server.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "neoforge-client.toml",
+      "path": "config/",
+      "size": 578,
+      "sha1": "b51515abb0c65a891514baffb4c78d2357ecd1ed",
+      "url": "https://mrdragonk.github.io/testlauncher/config/neoforge-client.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "neoforge-common.toml",
+      "path": "config/",
+      "size": 617,
+      "sha1": "35257a2f8092a8871ee8b80ee859f0f09fde215e",
+      "url": "https://mrdragonk.github.io/testlauncher/config/neoforge-common.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "neoforge-server.toml",
+      "path": "config/",
+      "size": 1177,
+      "sha1": "536538f1f29efb49318318113530bd4fd74c235b",
+      "url": "https://mrdragonk.github.io/testlauncher/config/neoforge-server.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "sodium-fingerprint.json",
+      "path": "config/",
+      "size": 427,
+      "sha1": "fdb5448c703c3ca1e2abe12a658c40170c6e75ae",
+      "url": "https://mrdragonk.github.io/testlauncher/config/sodium-fingerprint.json",
+      "type": "OTHER"
+    },
+    {
+      "name": "sodium-mixins.properties",
+      "path": "config/",
+      "size": 265,
+      "sha1": "b1fdf3038060accec696177db699276ed074a6d2",
+      "url": "https://mrdragonk.github.io/testlauncher/config/sodium-mixins.properties",
+      "type": "OTHER"
+    },
+    {
+      "name": "sodium-options.json",
+      "path": "config/",
+      "size": 663,
+      "sha1": "8c1576fa4de2498ccb7d6277aff243eac470421d",
+      "url": "https://mrdragonk.github.io/testlauncher/config/sodium-options.json",
+      "type": "OTHER"
+    },
+    {
+      "name": "terrablender.toml",
+      "path": "config/",
+      "size": 988,
+      "sha1": "194a663d21fe1df84f7230013c470329088fa710",
+      "url": "https://mrdragonk.github.io/testlauncher/config/terrablender.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "twilightforest-client.toml",
+      "path": "config/",
+      "size": 1983,
+      "sha1": "fd6a01ccde700b46841dbc234a8edee0bddf5f84",
+      "url": "https://mrdragonk.github.io/testlauncher/config/twilightforest-client.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "twilightforest-common.toml",
+      "path": "config/",
+      "size": 9154,
+      "sha1": "0ad45e494d26121ebf25634f75a2c9f690d836b3",
+      "url": "https://mrdragonk.github.io/testlauncher/config/twilightforest-common.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "variantsandventures.json",
+      "path": "config/",
+      "size": 1075,
+      "sha1": "713c21632b1bfb99c5a41be0faee83bb6a140319",
+      "url": "https://mrdragonk.github.io/testlauncher/config/variantsandventures.json",
+      "type": "OTHER"
+    },
+    {
+      "name": "config.json",
+      "path": "config/skinrestorer/",
+      "size": 612,
+      "sha1": "91fbbcb8f8b40411f9ac5f94181fd843865b4821",
+      "url": "https://mrdragonk.github.io/testlauncher/config/skinrestorer/config.json",
+      "type": "OTHER"
+    },
+    {
+      "name": "mojang_profile_cache.json",
+      "path": "config/skinrestorer/",
+      "size": 525,
+      "sha1": "f3c22f5cf5a8748f450cf890b8c6d0be5611f0ac",
+      "url": "https://mrdragonk.github.io/testlauncher/config/skinrestorer/mojang_profile_cache.json",
+      "type": "OTHER"
+    },
+    {
+      "name": "collapsible.json5",
+      "path": "config/roughlyenoughitems/",
+      "size": 46,
+      "sha1": "d3ddda466e4e5fb9048711c0424c8970d474fc7c",
+      "url": "https://mrdragonk.github.io/testlauncher/config/roughlyenoughitems/collapsible.json5",
+      "type": "OTHER"
+    },
+    {
+      "name": "config.json5",
+      "path": "config/roughlyenoughitems/",
+      "size": 5612,
+      "sha1": "b56001f087f7cd2b6aa2c9640e4bd813b07e1a1a",
+      "url": "https://mrdragonk.github.io/testlauncher/config/roughlyenoughitems/config.json5",
+      "type": "OTHER"
+    },
+    {
+      "name": "favorites.json5",
+      "path": "config/roughlyenoughitems/",
+      "size": 61,
+      "sha1": "413c0d78b009c2e235966e3a9437bd89258724f9",
+      "url": "https://mrdragonk.github.io/testlauncher/config/roughlyenoughitems/favorites.json5",
+      "type": "OTHER"
+    },
+    {
+      "name": "hints.json",
+      "path": "config/roughlyenoughitems/",
+      "size": 63,
+      "sha1": "eef1bbae76d587193b14dd38fc078709831e5da3",
+      "url": "https://mrdragonk.github.io/testlauncher/config/roughlyenoughitems/hints.json",
+      "type": "OTHER"
+    },
+    {
+      "name": "pinyin.properties",
+      "path": "config/roughlyenoughitems/",
+      "size": 49,
+      "sha1": "bab7eb9b82a9e54f5686550bfa5310e6de02bce7",
+      "url": "https://mrdragonk.github.io/testlauncher/config/roughlyenoughitems/pinyin.properties",
+      "type": "OTHER"
+    },
+    {
+      "name": "pinyin_double.properties",
+      "path": "config/roughlyenoughitems/",
+      "size": 74,
+      "sha1": "fc75e0a4ac76d02c8d11a5a42fe3670c685aeb6b",
+      "url": "https://mrdragonk.github.io/testlauncher/config/roughlyenoughitems/pinyin_double.properties",
+      "type": "OTHER"
+    },
+    {
+      "name": "amphibian_boot.yaml",
+      "path": "config/relics/relics/",
+      "size": 8786,
+      "sha1": "83fb82d3c2dea9d409f92455f1fb925a966f232c",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/amphibian_boot.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "aqua_walker.yaml",
+      "path": "config/relics/relics/",
+      "size": 2397,
+      "sha1": "f02eb361f2650c77f12bdb68e8e18fe8e0c83919",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/aqua_walker.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "bastion_ring.yaml",
+      "path": "config/relics/relics/",
+      "size": 2660,
+      "sha1": "a92585ff2292f1b6d9b809be628fca8262ba2b43",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/bastion_ring.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "blazing_flask.yaml",
+      "path": "config/relics/relics/",
+      "size": 5314,
+      "sha1": "261b59e8c9e8ab632b8c3d25574b44906c14cba5",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/blazing_flask.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "chorus_inhibitor.yaml",
+      "path": "config/relics/relics/",
+      "size": 3748,
+      "sha1": "a27910d8da8463a9fc5bd00c1dac340a9017560c",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/chorus_inhibitor.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "drowned_belt.yaml",
+      "path": "config/relics/relics/",
+      "size": 9064,
+      "sha1": "e0263aa557daecc0fdc8c823ce0a1440131584e2",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/drowned_belt.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "elytra_booster.yaml",
+      "path": "config/relics/relics/",
+      "size": 3755,
+      "sha1": "d37ae2bb5844893b8a842790ba2396d5acf91ea6",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/elytra_booster.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "enders_hand.yaml",
+      "path": "config/relics/relics/",
+      "size": 2672,
+      "sha1": "6ba0db25cecc81ebca7b4cec219a5e8f46821baa",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/enders_hand.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "holy_locket.yaml",
+      "path": "config/relics/relics/",
+      "size": 11568,
+      "sha1": "25c12fb1afcd41a17dfe26a57ffdec4cdf2b30b3",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/holy_locket.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "hunter_belt.yaml",
+      "path": "config/relics/relics/",
+      "size": 4065,
+      "sha1": "cec43e554fcff9f0d2933d7bdc38032faf82a4f6",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/hunter_belt.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "ice_breaker.yaml",
+      "path": "config/relics/relics/",
+      "size": 5641,
+      "sha1": "d0478f7b9c673257a684c429e053603f1ca63151",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/ice_breaker.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "ice_skates.yaml",
+      "path": "config/relics/relics/",
+      "size": 5646,
+      "sha1": "713bcad0fda33d9258ad35137acf1d898c1feb2a",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/ice_skates.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "infinity_ham.yaml",
+      "path": "config/relics/relics/",
+      "size": 4079,
+      "sha1": "007899b9bbdfedf3819d69005b0b2193b109a8c3",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/infinity_ham.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "jellyfish_necklace.yaml",
+      "path": "config/relics/relics/",
+      "size": 4503,
+      "sha1": "93c3c438ca9edab38d743864cd68381355f5243d",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/jellyfish_necklace.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "leather_belt.yaml",
+      "path": "config/relics/relics/",
+      "size": 2306,
+      "sha1": "536c4b40d2745180fe4674d0b47624e564910807",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/leather_belt.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "magic_mirror.yaml",
+      "path": "config/relics/relics/",
+      "size": 3897,
+      "sha1": "f75d2bc52ef021973939351de8dd821c175b3bf8",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/magic_mirror.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "magma_walker.yaml",
+      "path": "config/relics/relics/",
+      "size": 2815,
+      "sha1": "1790aada1ac76aedbaf176b0d82a0c4a7f506692",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/magma_walker.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "midnight_robe.yaml",
+      "path": "config/relics/relics/",
+      "size": 7055,
+      "sha1": "9d0642a8e73311aeefcb6f5b46dd1e78716de54f",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/midnight_robe.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "rage_glove.yaml",
+      "path": "config/relics/relics/",
+      "size": 14617,
+      "sha1": "d8c7c40e2dfd8fcdf29805747957cdf731ee214a",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/rage_glove.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "reflection_necklace.yaml",
+      "path": "config/relics/relics/",
+      "size": 5332,
+      "sha1": "ba3f2ed7e00ee0edd9da4e362ae6d756eb30b04e",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/reflection_necklace.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "roller_skates.yaml",
+      "path": "config/relics/relics/",
+      "size": 3945,
+      "sha1": "d58835dacf18103319557d7d6ce31d6f5914d947",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/roller_skates.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "shadow_glaive.yaml",
+      "path": "config/relics/relics/",
+      "size": 9949,
+      "sha1": "b3861098fd1227b2a1d548cfcf5b2937ffaf5d4d",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/shadow_glaive.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "space_dissector.yaml",
+      "path": "config/relics/relics/",
+      "size": 3902,
+      "sha1": "b6e43402f3d98948e45f4feb7ea4ef79fb447389",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/space_dissector.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "spore_sack.yaml",
+      "path": "config/relics/relics/",
+      "size": 16198,
+      "sha1": "789c969c53746e2461eabd449115c894dd86acc7",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/spore_sack.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "wool_mitten.yaml",
+      "path": "config/relics/relics/",
+      "size": 6746,
+      "sha1": "813b503ee1d245442c4f95ca9f72ac3e01ff9cef",
+      "url": "https://mrdragonk.github.io/testlauncher/config/relics/relics/wool_mitten.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "blacklist.json",
+      "path": "config/jei/",
+      "size": 19,
+      "sha1": "a8a4458dce77bc89e82e71719ad2cc14b2739d39",
+      "url": "https://mrdragonk.github.io/testlauncher/config/jei/blacklist.json",
+      "type": "OTHER"
+    },
+    {
+      "name": "ingredient-list-mod-sort-order.ini",
+      "path": "config/jei/",
+      "size": 98,
+      "sha1": "cac515a861853aabb3d6f190191c68cdbc7eb3b7",
+      "url": "https://mrdragonk.github.io/testlauncher/config/jei/ingredient-list-mod-sort-order.ini",
+      "type": "OTHER"
+    },
+    {
+      "name": "ingredient-list-type-sort-order.ini",
+      "path": "config/jei/",
+      "size": 162,
+      "sha1": "5b66b081233255d99c064ea8d0f73e75c4642b35",
+      "url": "https://mrdragonk.github.io/testlauncher/config/jei/ingredient-list-type-sort-order.ini",
+      "type": "OTHER"
+    },
+    {
+      "name": "jei-client.ini",
+      "path": "config/jei/",
+      "size": 8205,
+      "sha1": "4a67fbbfd3ab90e6fa16ac1733a80316e24bd4d9",
+      "url": "https://mrdragonk.github.io/testlauncher/config/jei/jei-client.ini",
+      "type": "OTHER"
+    },
+    {
+      "name": "jei-colors.ini",
+      "path": "config/jei/",
+      "size": 1338,
+      "sha1": "a9467c371d970f3bb88284e5878460e052589fc1",
+      "url": "https://mrdragonk.github.io/testlauncher/config/jei/jei-colors.ini",
+      "type": "OTHER"
+    },
+    {
+      "name": "jei-debug.ini",
+      "path": "config/jei/",
+      "size": 918,
+      "sha1": "f9bc860103810eed50e7e116dd960c2cb961f55e",
+      "url": "https://mrdragonk.github.io/testlauncher/config/jei/jei-debug.ini",
+      "type": "OTHER"
+    },
+    {
+      "name": "jei-mod-id-format.ini",
+      "path": "config/jei/",
+      "size": 463,
+      "sha1": "463229eb371eb1ddedf018aca6199c85267b41f2",
+      "url": "https://mrdragonk.github.io/testlauncher/config/jei/jei-mod-id-format.ini",
+      "type": "OTHER"
+    },
+    {
+      "name": "recipe-category-sort-order.ini",
+      "path": "config/jei/",
+      "size": 375,
+      "sha1": "812d4e9385e8991b88054722b423c1d597caab18",
+      "url": "https://mrdragonk.github.io/testlauncher/config/jei/recipe-category-sort-order.ini",
+      "type": "OTHER"
+    },
+    {
+      "name": "e4mc.toml",
+      "path": "config/e4mc/",
+      "size": 330,
+      "sha1": "d1aa65e18b5e1ab25d48bd1a6a44d25e898d41f8",
+      "url": "https://mrdragonk.github.io/testlauncher/config/e4mc/e4mc.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "General.toml",
+      "path": "config/CoroUtil/",
+      "size": 129,
+      "sha1": "1233bc5e9b76ae23493ad31db26e92b7da397270",
+      "url": "https://mrdragonk.github.io/testlauncher/config/CoroUtil/General.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "trades.json5",
+      "path": "config/biomeswevegone/",
+      "size": 170,
+      "sha1": "a87e5e076758df943fa2c7332bbcdb5123a7152b",
+      "url": "https://mrdragonk.github.io/testlauncher/config/biomeswevegone/trades.json5",
+      "type": "OTHER"
+    },
+    {
+      "name": "world_generation.json5",
+      "path": "config/biomeswevegone/",
+      "size": 2512,
+      "sha1": "1d566a0c3e3e351990354da07aecfb51251fa037",
+      "url": "https://mrdragonk.github.io/testlauncher/config/biomeswevegone/world_generation.json5",
+      "type": "OTHER"
+    },
+    {
+      "name": "client.toml",
+      "path": "config/artifacts/",
+      "size": 662,
+      "sha1": "1918035f0fb779e18f93fe5ce0372a0c287188b8",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/client.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "general.toml",
+      "path": "config/artifacts/",
+      "size": 1562,
+      "sha1": "58f92ec089e7e42eed0f95f38dd12d17501f7cd8",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/general.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "items.toml",
+      "path": "config/artifacts/",
+      "size": 13011,
+      "sha1": "e36eede30dc9b162a42d8079f3a8da71ecc48bbf",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/items.toml",
+      "type": "OTHER"
+    },
+    {
+      "name": "anglers_hat.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 2396,
+      "sha1": "133b6f71c2527b906030cee439b1618582a41d01",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/anglers_hat.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "cowboy_hat.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 2318,
+      "sha1": "781f9ae96e94a6668347e9c4ebd5993d5604bdab",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/cowboy_hat.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "cross_necklace.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 2345,
+      "sha1": "7aa498a88c3135e94d5a285c795afce0ed70e63b",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/cross_necklace.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "crystal_heart.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 2326,
+      "sha1": "6bd8f86085f4495fe5ca95ea888414aad652803e",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/crystal_heart.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "flame_pendant.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 3892,
+      "sha1": "a478f60db54e56f7b3100a4e80f649c73a7d1390",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/flame_pendant.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "lucky_scarf.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 2450,
+      "sha1": "89592a217f61c8fbe4cea61327cb9e590e3e6059",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/lucky_scarf.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "novelty_drinking_hat.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 4213,
+      "sha1": "1fc65ab8fb051b5cd369d5b20dce179257977d11",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/novelty_drinking_hat.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "plastic_drinking_hat.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 4213,
+      "sha1": "1fc65ab8fb051b5cd369d5b20dce179257977d11",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/plastic_drinking_hat.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "scarf_of_invisibility.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 3892,
+      "sha1": "5a3debd72fdad1020b6c15b8a0be20905c6a0dd1",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/scarf_of_invisibility.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "shock_pendant.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 3741,
+      "sha1": "d03502b7bf461144f83e0fd3c8a1d888f849094d",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/shock_pendant.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "snorkel.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 2399,
+      "sha1": "dd247c4b28718213dd464819efbc25a5090fc9a6",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/snorkel.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "superstitious_hat.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 2453,
+      "sha1": "5ebd76a6ec42e85a267427b58271335d5b5d48c5",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/superstitious_hat.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "thorn_pendant.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 5191,
+      "sha1": "fe192f0f0576e8239465111244af11aaff761cc0",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/thorn_pendant.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "universal_attractor.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 2400,
+      "sha1": "dbea3085d911a4e0b627c5074312446eeb5327b7",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/universal_attractor.yaml",
+      "type": "OTHER"
+    },
+    {
+      "name": "villager_hat.yaml",
+      "path": "config/artifacts/relics/",
+      "size": 2326,
+      "sha1": "b27bebaed8c6673fc0a205d7a97ab50b09c34f39",
+      "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/villager_hat.yaml",
+      "type": "OTHER"
+    }
+  ]
+}
