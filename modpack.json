@@ -878,7 +878,7 @@
     }
   ],
   "mods": [
-  {
+    {
       "path": "mods/skinrestorer-2.1.0+1.21-neoforge.jar",
       "category": "optional",
       "name": "SkinRestorer",
