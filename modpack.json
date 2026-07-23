@@ -876,5 +876,16 @@
       "url": "https://mrdragonk.github.io/testlauncher/config/artifacts/relics/villager_hat.yaml",
       "type": "OTHER"
     }
+  ],
+  "mods": [
+  {
+      "path": "mods/skinrestorer-2.1.0+1.21-neoforge.jar",
+      "category": "optional",
+      "name": "SkinRestorer",
+      "description": "Завантаження кастомних скінів",
+      "author": "Xaero96",
+      "icon": "https://example.com/icons/minimap.png",
+      "homepage": "https://modrinth.com/mod/xaeros-minimap"
+    }
   ]
 }
